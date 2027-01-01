@@ -9,7 +9,7 @@
 .externalNativeBuild/
 .cxx/
 *.apk
-!releases/CarromAim-release.apk
+!releases/CarromAim-debug.apk
 *.aab
 *.keystore
 *.jks

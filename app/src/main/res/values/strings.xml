@@ -1,15 +1,3 @@
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">CarromAim</string>
-    <string name="accessibility_service_label">CarromAim Swipe Service</string>
-    <string name="accessibility_service_description">Carrom Pool বোর্ড স্ক্রিন বিশ্লেষণ করে স্বয়ংক্রিয় সোয়াইপ গেস্চার পাঠানোর জন্য CarromAim এই অ্যাক্সেসিবিলিটি সার্ভিস ব্যবহার করে।</string>
-    <string name="notif_channel_name">CarromAim Screen Capture</string>
-    <string name="notif_title">CarromAim চালু আছে</string>
-    <string name="notif_text">স্ক্রিন ক্যাপচার ও বল ডিটেকশন চলছে</string>
-    <string name="btn_accessibility">১. Accessibility চালু করুন</string>
-    <string name="btn_start_capture">২. স্ক্রিন ক্যাপচার শুরু করুন</string>
-    <string name="btn_stop_capture">স্ক্রিন ক্যাপচার বন্ধ করুন</string>
-    <string name="btn_auto_off">Auto-Shot: বন্ধ</string>
-    <string name="btn_auto_on">Auto-Shot: চালু</string>
-    <string name="btn_debug">DEBUG (বল গণনা লগ)</string>
 </resources>

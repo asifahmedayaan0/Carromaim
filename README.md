@@ -1,23 +1,21 @@
 # CarromAim
 
-OpenCV 4.9.0, MediaProjection এবং AccessibilityService ভিত্তিক Android স্ক্রিন-ভিশন ও অটো-সোয়াইপ অ্যাপ।
+OpenCV 4.9.0, MediaProjection, AccessibilityService ও `TYPE_APPLICATION_OVERLAY` ফ্লোটিং HUD ভিত্তিক Android স্ক্রিন-ভিশন ও অটো-সোয়াইপ অ্যাপ।
 
-## ডাউনলোড (সরাসরি Android ফোনে)
-- **[CarromAim-release.apk ডাউনলোড করুন (37 MB)](https://github.com/asifahmedayaan0/Carromaim/raw/main/releases/CarromAim-release.apk)**
-- ফাইল পেজ: [releases/CarromAim-release.apk](https://github.com/asifahmedayaan0/Carromaim/blob/main/releases/CarromAim-release.apk)
+## ডাউনলোড (v1.1 — 37 MB)
+- **[CarromAim-debug.apk সরাসরি ডাউনলোড করুন](https://github.com/asifahmedayaan0/Carromaim/raw/main/releases/CarromAim-debug.apk)**
+- Release পেজ: [v1.1.0](https://github.com/asifahmedayaan0/Carromaim/releases/tag/v1.1.0)
 
-## ইনস্টলেশন ও সেটআপ গাইড
-1. উপরের লিংক থেকে APK ডাউনলোড করে ইনস্টল করুন (অথবা `adb install -r CarromAim-release.apk`)। Android 13+ হলে নোটিফিকেশন অনুমতি Allow করুন।
-2. **১. Accessibility চালু করুন** বাটনে ট্যাপ করুন → Settings → Downloaded Apps/Installed Services থেকে **`CarromAim Swipe Service`** চালু (ON) করুন → অ্যাপে ফিরে আসুন।
-3. **২. স্ক্রিন ক্যাপচার শুরু করুন** বাটনে ট্যাপ করুন → MediaProjection ডায়ালগে **Start now / Entire screen** অনুমতি দিন।
-4. প্রয়োজনে **Auto-Shot: বন্ধ** বাটনে ট্যাপ করে **চালু** করুন।
-5. **Carrom Pool** গেমে ফিরে যান।
+## সেটআপ গাইড
+1. **Accessibility Service চালু করুন:** Settings → Accessibility → Downloaded Apps / Installed Services → **CarromAim** ON করুন।
+2. **"Display over other apps" অনুমতি দিন:** অ্যাপ খুললে সেটিংস খুলবে — **CarromAim** এর জন্য Allow করুন।
+3. **স্ক্রিন ক্যাপচার অনুমতি দিন:** অ্যাপের লেখায় ট্যাপ করুন → **Start now / Entire screen** Allow করুন।
+4. **গেমে ফিরে যান:** **Carrom Pool** খুলুন। উপরে ফ্লোটিং HUD-এ **Auto Line**, **Auto Play**, **DEBUG** সুইচ দেখা যাবে।
 
-## DEBUG ও Logcat
-অ্যাপের **DEBUG (বল গণনা লগ)** বাটনে চাপলে `CarromAimDebug` ট্যাগে `white`, `color`, `pocket`, `striker` গণনা এবং বোর্ডের মাপ লগ হবে।
+## ডিবাগিং ও PNG ফ্রেম সেভ
+ফ্লোটিং HUD-এর **DEBUG** সুইচ চালু করলে `CarromAimDebug` ট্যাগে `white/color/pocket` গণনা লগ হবে এবং প্রতি ২ সেকেন্ডে PNG ফ্রেম সেভ হবে:
+`/Android/data/com.aim.carrom/files/debug_frame_<timestamp>.png`
 
 ```bash
-adb logcat -s CarromAimDebug:D CarromAimCapture:I CarromAimSwipe:D CarromAimMain:I
+adb logcat -s CarromAimDebug
 ```
-
-থ্রেশহোল্ড টিউন করতে `app/src/main/java/com/aim/carrom/ShotDetector.kt` এর `Thresholds` অবজেক্ট পরিবর্তন করুন।
