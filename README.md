@@ -2,11 +2,12 @@
 
 OpenCV 4.9.0, MediaProjection এবং AccessibilityService ভিত্তিক Android স্ক্রিন-ভিশন ও অটো-সোয়াইপ অ্যাপ।
 
-## ডাউনলোড
-এই রিপোজিটরির **Releases** পেজ থেকে `CarromAim-release.apk` ডাউনলোড করুন।
+## ডাউনলোড (সরাসরি Android ফোনে)
+- **[CarromAim-release.apk ডাউনলোড করুন (37 MB)](https://github.com/asifahmedayaan0/Carromaim/raw/main/releases/CarromAim-release.apk)**
+- ফাইল পেজ: [releases/CarromAim-release.apk](https://github.com/asifahmedayaan0/Carromaim/blob/main/releases/CarromAim-release.apk)
 
 ## ইনস্টলেশন ও সেটআপ গাইড
-1. APK ডাউনলোড করে ইনস্টল করুন (অথবা `adb install -r CarromAim-release.apk`)। Android 13+ হলে নোটিফিকেশন অনুমতি Allow করুন।
+1. উপরের লিংক থেকে APK ডাউনলোড করে ইনস্টল করুন (অথবা `adb install -r CarromAim-release.apk`)। Android 13+ হলে নোটিফিকেশন অনুমতি Allow করুন।
 2. **১. Accessibility চালু করুন** বাটনে ট্যাপ করুন → Settings → Downloaded Apps/Installed Services থেকে **`CarromAim Swipe Service`** চালু (ON) করুন → অ্যাপে ফিরে আসুন।
 3. **২. স্ক্রিন ক্যাপচার শুরু করুন** বাটনে ট্যাপ করুন → MediaProjection ডায়ালগে **Start now / Entire screen** অনুমতি দিন।
 4. প্রয়োজনে **Auto-Shot: বন্ধ** বাটনে ট্যাপ করে **চালু** করুন।
